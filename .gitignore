@@ -1,0 +1,21 @@
+# PyCache files
+__pycache__/
+cutlass_library.egg-info/
+
+# Local builds and Python environments
+/build/
+*.so
+*.o
+*.dylib
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Downloaded datasets and local files
+/data/
+*.log
+.DS_Store
+.ipynb_checkpoints/
+.env
+.env.*
